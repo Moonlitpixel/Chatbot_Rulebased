@@ -1,0 +1,26 @@
+{
+  "en": {
+    "hello": "Hello! How can I help you today?",
+    "hours": "Our office hours are 9 AM to 5 PM, Monday to Friday.",
+    "location": "We are located at 123 Main Street, City.",
+    "services": "We offer web development, mobile apps, and IT consulting services.",
+    "contact": "You can reach us at contact@example.com or call +1 (555) 123-4567.",
+    "support": "For technical support, please email support@example.com."
+  },
+  "es": {
+    "hello": "¡Hola! ¿Cómo puedo ayudarte hoy?",
+    "hours": "Nuestro horario de oficina es de 9 a.m. a 5 p.m., de lunes a viernes.",
+    "location": "Estamos ubicados en 123 Calle Principal, Ciudad.",
+    "services": "Ofrecemos desarrollo web, aplicaciones móviles y servicios de consultoría informática.",
+    "contact": "Puede contactarnos en contacto@ejemplo.com o llamar al +1 (555) 123-4567.",
+    "support": "Para soporte técnico, envíe un correo a soporte@ejemplo.com."
+  },
+  "fr": {
+    "hello": "Bonjour! Comment puis-je vous aider aujourd'hui?",
+    "hours": "Nos horaires de bureau sont de 9h à 17h, du lundi au vendredi.",
+    "location": "Nous sommes situés au 123 rue principale, Ville.",
+    "services": "Nous proposons le développement web, les applications mobiles et des services de conseil informatique.",
+    "contact": "Vous pouvez nous joindre à contact@exemple.com ou appeler le +1 (555) 123-4567.",
+    "support": "Pour le support technique, veuillez envoyer un e-mail à support@exemple.com."
+  }
+}

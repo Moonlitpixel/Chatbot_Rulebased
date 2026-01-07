@@ -1,0 +1,170 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center chat container */
+body {
+  display: flex;
+  justify-content: center; /* horizontal center */
+  align-items: center;     /* vertical center */
+  min-height: 100vh;       /* full viewport height */
+}
+
+/* Container */
+body.light-mode {
+  background-color: #f0f2f5;
+  color: #000;
+}
+
+body.dark-mode {
+  background-color: #1e1e1e;
+  color: #fff;
+}
+
+.chat-container {
+  width: 400px;
+  max-width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Mode toggle button */
+.mode-toggle {
+  margin-bottom: 5px;
+}
+
+.mode-toggle button {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #0084ff;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.mode-toggle button:hover {
+  background-color: #006bbd;
+}
+
+/* Chatbox */
+.chatbox {
+  background-color: var(--chatbox-bg);
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 500px;
+  width: 100%;
+}
+
+/* Chatlogs */
+.chatlogs {
+  flex: 1;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  overflow-y: auto;
+  background-color: var(--chatlogs-bg);
+}
+
+/* Message bubbles */
+.message {
+  max-width: 70%;
+  padding: 10px 15px;
+  border-radius: 20px;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+.user {
+  background-color: #0084ff;
+  color: #fff;
+  align-self: flex-end;
+  border-bottom-right-radius: 0;
+}
+
+.bot {
+  background-color: var(--bot-bg);
+  color: var(--bot-color);
+  align-self: flex-start;
+  border-bottom-left-radius: 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Input area */
+.input-area {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  background-color: var(--input-bg);
+  border-top: 1px solid #ddd;
+}
+
+.input-area input,
+.input-area select {
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-area input {
+  flex: 1;
+}
+
+.input-area button {
+  background-color: #0084ff;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.input-area button:hover {
+  background-color: #006bbd;
+}
+
+/* Scrollbar */
+.chatlogs::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chatlogs::-webkit-scrollbar-thumb {
+  background-color: rgba(0,0,0,0.2);
+  border-radius: 3px;
+}
+
+.chatlogs::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+/* Light and dark mode variables */
+body.light-mode {
+  --chatbox-bg: #fff;
+  --chatlogs-bg: #e5ddd5;
+  --input-bg: #f0f2f5;
+  --bot-bg: #fff;
+  --bot-color: #333;
+}
+
+body.dark-mode {
+  --chatbox-bg: #2c2c2c;
+  --chatlogs-bg: #1e1e1e;
+  --input-bg: #2c2c2c;
+  --bot-bg: #3a3a3a;
+  --bot-color: #fff;
+}
